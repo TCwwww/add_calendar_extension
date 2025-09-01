@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Event Scraper → Google Calendar",
+  "version": "0.1.0",
+  "description": "Extract events from web pages and add them to Google Calendar",
+  "permissions": ["activeTab","scripting","storage","identity","tabs"],
+  "host_permissions": ["http://*/*","https://*/*","file:///*"],
+  "background": { "service_worker": "sw.js", "type": "module" },
+  "action": { "default_popup": "popup.html" },
+  "options_page": "options.html",
+  "oauth2": {
+    "client_id": "511067202419-ds1ak050r35fph9v2ufuj9vhedg465mr.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/calendar.events",
+      "https://www.googleapis.com/auth/calendar.readonly"
+    ]
+  },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Scraper – Popup</title>
+  <style>
+    body { font-family: -apple-system, system-ui, Segoe UI, Roboto, Arial, sans-serif; margin: 12px; color: #e6e6e6; background:#1e1e1e; }
+    .header h1 { font-size: 16px; }
+    .header p { color:#b0b0b0; font-size: 12px; }
+    .section { margin-top: 12px; }
+    .event-item { border:1px solid #404040; border-radius:8px; padding:10px; margin:8px 0; background:#2a2a2a; }
+    .event-title { font-weight:600; }
+    .event-details { color:#c8c8c8; font-size:12px; margin-top:6px; }
+    .event-actions { margin-top:8px; display:flex; gap:8px; }
+    .bulk-actions { display:flex; align-items:center; gap:8px; justify-content:space-between; margin:8px 0; }
+    .form-group { display:flex; align-items:center; gap:6px; }
+    .btn { border:1px solid #404040; background:#2a2a2a; color:#e6e6e6; padding:6px 10px; border-radius:6px; cursor:pointer; }
+    .btn:hover { background:#333; }
+    .btn-primary { background:#2563eb; border-color:#1e40af; }
+    .btn-primary:hover { background:#1d4ed8; }
+    .btn-secondary { background:#374151; border-color:#4b5563; }
+    .btn-success { background:#16a34a; border-color:#15803d; }
+    .btn-danger { background:#dc2626; border-color:#b91c1c; }
+    .error { color:#fca5a5; background:#2a1f1f; border:1px solid #6b2d2d; padding:8px; border-radius:6px; }
+    .confidence-badge { margin-left:auto; font-size:11px; padding:2px 6px; border-radius:10px; }
+    .confidence-high { background:#065f46; color:#d1fae5; }
+    .confidence-medium { background:#92400e; color:#ffedd5; }
+    .confidence-low { background:#7f1d1d; color:#fee2e2; }
+    input, select, textarea { background:#1f2937; border:1px solid #374151; color:#e5e7eb; border-radius:6px; padding:6px; }
+    label { font-size:12px; color:#cbd5e1; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
